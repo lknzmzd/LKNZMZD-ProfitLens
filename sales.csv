@@ -1,0 +1,3 @@
+id,date,type,sku,qty,price,cost,shipping,ads,rate,flat,other,discount,refund,bucket,amount,note
+demo-s1,2026-01-02,sale,MUG-01,4,25.00,10,3,2,4,0.30,1,0,0,,,Example sale
+demo-s2,2026-01-02,expense,,,,,,,,,,,,other,5,Packaging supplies
